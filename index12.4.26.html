@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maryam | Portfolio</title>
+<meta name="description" content="Content creator making reels and photo posts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#fff;--soft:#a79c96;--line:#2a2220;--accent:#ff8f62;--tile:#14100e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,5vw,64px);background:linear-gradient(#000a,#0000)}
+header strong{font-weight:800;font-size:1.1rem}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;color:#ffffffb8;font-weight:600}
+nav a:hover{color:#fff}
+.hero{position:relative;height:100vh;min-height:560px;overflow:hidden}
+#ring{position:absolute;inset:0;width:100%;height:100%}
+.content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px}
+.word{display:flex;align-items:center;justify-content:center;height:1.1em;font-size:min(176px,22vw);font-weight:600;letter-spacing:-.03em;line-height:1}
+.word b{font-weight:inherit;background:linear-gradient(12deg,#fffaf6 28%,#ffe6d6 46%,#ffbc98 66%,#ff8f62 88%,#ff7a4c);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .02em}
+.caret{display:inline-block;width:max(1.5px,.0091em);height:.705em;margin-left:.04em;background:#ffb48c}
+.sub{margin-top:26px;font-size:18px;line-height:24px;color:#ffffffeb;max-width:34em}
+.btn{margin-top:19px;display:inline-flex;align-items:center;height:41px;padding:0 17px;border-radius:10px;background:#fff;color:#000;font-size:15px;font-weight:500;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px #ff7a4c73}
+section.s{padding:clamp(56px,9vw,120px) clamp(20px,5vw,64px);max-width:1200px;margin:auto}
+h2{font-size:clamp(1.8rem,4vw,3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.tile{aspect-ratio:4/3;background:var(--tile);border:1px solid var(--line);border-radius:8px;display:flex;align-items:flex-end;padding:16px;font-weight:600;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover}
+.about{display:grid;grid-template-columns:minmax(220px,1fr) 1.4fr;gap:clamp(24px,5vw,64px);align-items:start}
+.about img{width:100%;border-radius:8px;display:block;background:var(--tile);aspect-ratio:4/5;object-fit:cover}
+.about p{color:var(--soft);font-size:1.15rem;max-width:56ch}
+.about p+p{margin-top:16px}
+.rows{border-top:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .2s}
+a.row:hover{padding-left:12px;color:var(--accent)}
+.row span:first-child{color:var(--soft);font-weight:600}
+.row span:last-child{font-size:clamp(1.1rem,3vw,1.8rem);font-weight:600;overflow-wrap:anywhere;text-align:right}
+.soon span:last-child{color:var(--soft);font-weight:400}
+footer{padding:32px;color:var(--soft);border-top:1px solid var(--line);text-align:center}
+@media (max-width:640px){.about{grid-template-columns:1fr}nav{gap:18px}.sub{font-size:15px;line-height:21px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.row,.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <strong>Maryam</strong>
+  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<div class="hero" id="top">
+  <canvas id="ring" aria-hidden="true"></canvas>
+  <div class="content">
+    <div class="word" aria-label="Reels, Posts, Content"><b id="w"></b><i class="caret" id="c"></i></div>
+    <p class="sub">Maryam is a content creator making<br>reels and photo posts.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</div>
+
+<section class="s" id="work">
+  <h2>Work</h2>
+  <div class="grid">
+    <!-- Replace a tile's text with: <img src="images/your-image.jpg" alt="Project name"> -->
+    <div class="tile">Project one</div>
+    <div class="tile">Project two</div>
+    <div class="tile">Project three</div>
+    <div class="tile">Project four</div>
+    <div class="tile">Project five</div>
+    <div class="tile">Project six</div>
+  </div>
+</section>
+
+<section class="s" id="about">
+  <h2>About</h2>
+  <div class="about">
+    <img src="images/me.jpg" alt="Portrait of Maryam">
+    <div>
+      <p>I'm Maryam, a content creator. I make reels and photo posts.</p>
+      <p>Write two or three more sentences here about how you work, the tools you use and the kind of content you make.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="contact">
+  <h2>Contact</h2>
+  <div class="rows">
+    <a class="row" href="mailto:maryamnakhal397@gmail.com"><span>Email</span><span>maryamnakhal397@gmail.com</span></a>
+    <a class="row" href="https://wa.me/963994332006" target="_blank" rel="noopener"><span>WhatsApp</span><span>0994 332 006</span></a>
+    <!-- When your Instagram is ready: change this div to <a class="row" href="https://instagram.com/USERNAME" target="_blank" rel="noopener"> and remove class "soon" -->
+    <div class="row soon"><span>Instagram</span><span>Coming soon</span></div>
+  </div>
+</section>
+</main>
+<footer>© Maryam</footer>
+
+<script>
+(function(){
+  // One clock: performance.now(), or a paused Web Animation when ?rec=1
+  var rec=/[?&]rec=1/.test(location.search),anim=null;
+  if(rec){var h=document.createElement('div');h.style.cssText='position:fixed;width:1px;height:1px;opacity:0;pointer-events:none';document.body.appendChild(h);
+    anim=h.animate([{transform:'translateX(0)'},{transform:'translateX(100000px)'}],{duration:100000,easing:'linear',fill:'both'});anim.pause();}
+  var t0=performance.now();
+  function now(){return rec?Number(anim.currentTime)||0:performance.now()-t0;}
+
+  // Typewriter: pure function of time
+  var W=['Reels','Posts','Content'];
+  function view(t){
+    for(var i=0;;i++){
+      var a=W[i%3],b=W[(i+1)%3],H=2600,D=a.length*70,E=250,T=b.length*100,P=150,tot=H+D+E+T+P;
+      if(t>=tot){t-=tot;continue;}
+      if(t<H)return[a,false]; t-=H;
+      if(t<D)return[a.slice(0,a.length-Math.floor(t/70)),true]; t-=D;
+      if(t<E)return['',true]; t-=E;
+      if(t<T)return[b.slice(0,Math.min(b.length,Math.floor(t/100)+1)),true];
+      return[b,false];
+    }
+  }
+
+  // Ring: fins drawn once on an offscreen canvas, then rotated
+  var cv=document.getElementById('ring'),cx=cv.getContext('2d'),off,S,R,ccx,ccy,dpr;
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function build(){
+    dpr=Math.min(window.devicePixelRatio||1,1.5);
+    var w=cv.clientWidth,h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;
+    var portrait=w<h*0.8;
+    R=portrait?w*0.95:Math.min(w*0.5,h*0.75);
+    ccx=w/2;ccy=portrait?h*0.62:h*0.92;
+    S=Math.ceil(R*2.3);
+    off=document.createElement('canvas');off.width=off.height=S*dpr;
+    var o=off.getContext('2d');o.scale(dpr,dpr);o.translate(S/2,S/2);
+    var r0=R*0.84,N=260,seed=7;
+    function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647;}
+    o.lineCap='round';
+    for(var i=0;i<N;i++){
+      var th=i/N*Math.PI*2,k=(Math.cos(th-1.1)+1)/2,hue=(350+k*40)%360;
+      var col='hsl('+hue+',100%,'+(52+k*12)+'%)';
+      var len=R*(0.14+rnd()*0.1),sweep=0.16+rnd()*0.08,rr=r0+rnd()*R*0.04;
+      o.strokeStyle=col;o.shadowColor=col;o.shadowBlur=14;o.globalAlpha=0.55+rnd()*0.45;o.lineWidth=0.8+rnd()*1.8;
+      o.beginPath();o.moveTo(Math.cos(th)*rr,Math.sin(th)*rr);
+      o.quadraticCurveTo(Math.cos(th+sweep*0.4)*(rr+len*0.6),Math.sin(th+sweep*0.4)*(rr+len*0.6),Math.cos(th+sweep)*(rr+len),Math.sin(th+sweep)*(rr+len));
+      o.stroke();
+    }
+    o.globalAlpha=0.9;o.shadowBlur=22;o.shadowColor='#ff5a5a';o.strokeStyle='#ff6a4a';o.lineWidth=1.5;
+    o.beginPath();o.arc(0,0,r0,0,Math.PI*2);o.stroke();
+  }
+  function draw(t){
+    var w=cv.width/dpr,h=cv.height/dpr;
+    cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,w,h);
+    var g=cx.createRadialGradient(ccx,ccy,R*0.8,ccx,ccy,R*1.15);
+    g.addColorStop(0,'rgba(255,70,60,.22)');g.addColorStop(1,'rgba(0,0,0,0)');
+    cx.fillStyle=g;cx.fillRect(0,0,w,h);
+    cx.save();cx.translate(ccx,ccy);cx.rotate(reduce?0:t/1000*0.06);
+    cx.drawImage(off,-S/2,-S/2,S,S);cx.restore();
+    cx.fillStyle='#000';cx.beginPath();cx.arc(ccx,ccy,R*0.83,0,Math.PI*2);cx.fill();
+  }
+
+  var wEl=document.getElementById('w'),cEl=document.getElementById('c'),last='\u0000';
+  function frame(){
+    var t=now(),v=view(t);
+    if(v[0]!==last){wEl.textContent=v[0];last=v[0];}
+    cEl.style.opacity=(v[1]||Math.floor(t/550)%2===0)?1:0;
+    draw(t);
+    if(!rec||true)requestAnimationFrame(frame);
+  }
+  build();addEventListener('resize',build);
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
